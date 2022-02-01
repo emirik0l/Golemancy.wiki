@@ -1,5 +1,3 @@
-# Soulstones
-
 To get started with Golemancy, the first thing you will need is an empty soulstone, which is made from nether quartz in the stonecutter:
 
 ![empty soulstone recipe](https://raw.githubusercontent.com/emirik0l/Golemancy/main/readme/empty-soulstone.png)
