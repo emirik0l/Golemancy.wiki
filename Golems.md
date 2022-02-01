@@ -33,3 +33,5 @@ This handy device has a number of useful functions:
 - Link a golem to itself to unlink it.
 
 Golems consider their linked block as "home" and will return to it when they're not busy doing something else. Some golems can do other things with their linked block, like insert or extract items from a chest or other inventory.
+
+# Golem Types
