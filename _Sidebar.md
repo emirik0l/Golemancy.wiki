@@ -1,4 +1,5 @@
 - [Home](https://github.com/emirik0l/Golemancy/wiki)
 - [Soulstones](https://github.com/emirik0l/Golemancy/wiki/Soulstones)
+    - [The Soul Mirror](https://github.com/emirik0l/Golemancy/wiki/Soulstones#the-soul-mirror)
 - [Golems](https://github.com/emirik0l/Golemancy/wiki/Golems)
 - [Golem Types](https://github.com/emirik0l/Golemancy/wiki/Golem-Types)
