@@ -1,10 +1,12 @@
+# Natural Golems
+
 ## Covetous Golem
 
 Comes from Endermen. They pick up any dropped items nearby; if they're linked to an inventory, they'll deposit the items into it. Smarter golems can detect items from further away.
 
 ## Curious Golem
 
-Comes from Slimes. Give them a "block" to hold (i.e. a silk-touched diamond ore), and have them follow you around. If they detect any instances of that block nearby, they'll stare intently at it - even through solid walls! Smarter golems can "sense" further.
+Comes from Slimes. Give them a block to hold (i.e. a silk-touched diamond ore), and have them follow you around. If they detect any instances of that block nearby, they'll stare intently at it - even through solid walls! Smarter golems can "sense" further.
 
 ## Entropic Golem
 
@@ -22,12 +24,25 @@ Comes from Shulkers. They are ranged warriors that throw clay balls at enemies. 
 
 Comes from Drowned. Give them a fishing rod, and they will fish for you at nearby water sources. Agile golems fish fish faster, and smart golems produce less junk. However, they can never fish up treasure.
 
+## Parched Golem
 
-Parched Soul - comes from Blazes and Husks. They can fill buckets from fluid blocks and store them in their linked inventory. They can also get empty buckets from their linked inventory.
-Restless Soul - comes from Skeletons. They wander around randomly, but don't do much else... do they?
-Tactile Soul - comes from Phantoms. They'll right-click their linked block every few seconds, like a player.
-Valiant Soul - comes from Ravagers and Guardians. You can equip them with tools by right-clicking, and they'll fight off enemies.
-Weeping Soul - comes from Ghasts. They can heal other golems and even other types of pets, like wolves.
+Comes from Blazes and Husks. If you give them a bucket to hold, they will fill it with water or lava they find nearby. If you link them to an inventory, they can deposit full buckets and withdraw empty buckets from it.
+
+## Restless Golem
+
+Comes from Skeletons. They wander around randomly and like flowers, but they don't do much else... maybe they're looking for something to listen to?
+
+## Tactile Golem
+
+Comes from Phantoms. Link them to a block and they will interact with it every few seconds, just like a player does. They can open doors, push buttons, pull levers, and so on.
+
+## Valiant Golem
+
+Comes from Ravagers and Guardians. They are melee combat golems that will fight with you and help you to defeat enemies. Give them weapons and they will use them in combat; they can even get weapons from linked inventories.
+
+## Weeping Golem
+
+Comes from Ghasts. They can heal other golems and even other types of pets, like wolves. They can't heal players or other peoples' pets, though.
 
 Careful Soul - comes from grafting Covetous and Curious souls. They will extract items from their linked chest and "sort" them into any container nearby that contains at least 1 of the same item.
 Rustic Soul - comes from grafting Covetous and Entropic souls. They are similar to Entropic golems, but they'll break any crops, gourds, or 2-block sugarcanes they find nearby.
