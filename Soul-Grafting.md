@@ -19,7 +19,7 @@ To use the soul mirror, just hold it in your off-hand and right-click with a sou
 
 ## The Soul Grafter
 
-With a soul mirror, you can see the hidden genetics of your soulstones. However, souls captured from a natural mob will always have the exact same genes. If you want to breed soulstones together and get the best possible genes, you will need a soul grafter:
+With a soul mirror, you can see the hidden genetics of your soulstones. However, souls captured from a natural mob will always have the exact same genes. If you want to breed two different soulstones together and get the best possible genes, you will need a soul grafter:
 
 ![soul grafter recipe](https://raw.githubusercontent.com/emirik0l/Golemancy/main/readme/soul-grafter.png)
 
