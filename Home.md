@@ -1,5 +1,3 @@
-Golemancy is a mod about capturing the souls of mobs, breeding them, and using them to create faithful golem servants to do your bidding. You can create golems that will fight for you, gather items, and otherwise automate your Minecraft world!
-
 To get started with Golemancy, the first thing you will need is an empty soulstone, which is made from nether quartz in the stonecutter:
 
 ![empty soulstone recipe](https://raw.githubusercontent.com/emirik0l/Golemancy/main/readme/empty-soulstone.png)
