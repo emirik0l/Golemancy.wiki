@@ -1,5 +1,9 @@
 ## Natural Golems
 
+||||
+|--- |--- |--- |
+|**Type**|**Origin**|**Description**|
+
 * **Covetous Golem**: come from Endermen. They can pick up items and put them in their linked inventory.
 * **Curious Golem**: come from Slimes. If you give them a "block" item (i.e. a silk-touched diamond ore) to hold, they will stare at any nearby instances of that item - even through walls!
 * **Entropic Golem**: come from Creepers and Silverfish. Link them to a block, and they'll break any instances of that block they find nearby. They'll need a high strength to break very hard blocks!
