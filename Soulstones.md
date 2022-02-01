@@ -7,3 +7,18 @@ Many of the hostile mobs in the Minecraft world have souls that can be captured 
 ![a filled soulstone](https://raw.githubusercontent.com/emirik0l/Golemancy/main/readme/filled-soulstone.png)
 
 You can also "clean" a filled soulstone to empty it out by crafting it with a piece of soul sand.
+
+## The Soul Mirror
+
+Soulstones might look simple, but each one has a set of attributes and genetics that determines the type and abilities of the golems it will create. If you want to see these genes, you'll need a soul mirror:
+
+![soul mirror recipe](https://raw.githubusercontent.com/emirik0l/Golemancy/main/readme/soul-mirror.png)
+
+To use the soul mirror, just hold it in your off-hand and right-click with a soulstone in the other hand.
+
+![soul mirror screen](https://raw.githubusercontent.com/emirik0l/Golemancy/main/readme/soul-mirror-screen.png)
+
+The genes a soulstone can have are as follows:
+
+
+
