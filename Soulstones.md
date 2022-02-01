@@ -18,7 +18,14 @@ To use the soul mirror, just hold it in your off-hand and right-click with a sou
 
 ![soul mirror screen](https://raw.githubusercontent.com/emirik0l/Golemancy/main/readme/soul-mirror-screen.png)
 
-The genes a soulstone can have are as follows:
+Soulstones have the following genes:
+
+- **Type**: Determines what kind of golem this soulstone  will create.
+- **Potency**: Determines how many "offspring" you will get when you graft this soulstone.
+- **Strength**: Determines golem attack damage, what kind of blocks they can break, etc.
+- **Agility**: Determines how quickly a golem can move.
+- **Vigor**: Determines how much health a golem will have.
+- **Smarts**: Determines how far a golem can "see" when performing its tasks.
 
 
 
