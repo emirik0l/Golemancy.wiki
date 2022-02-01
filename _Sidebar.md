@@ -3,4 +3,6 @@
     - [The Soul Mirror](https://github.com/emirik0l/Golemancy/wiki/Soulstones#the-soul-mirror)
     - [The Soul Grafter](https://github.com/emirik0l/Golemancy/wiki/Soulstones#the-soul-grafter)
 - [Golems](https://github.com/emirik0l/Golemancy/wiki/Golems)
+    - [Terracotta Golems](https://github.com/emirik0l/Golemancy/wiki/Golems#terracotta-golems)
+    - [The Golem Wand](https://github.com/emirik0l/Golemancy/wiki/Golems#the-golem-wand)
 - [Golem Types](https://github.com/emirik0l/Golemancy/wiki/Golem-Types)
