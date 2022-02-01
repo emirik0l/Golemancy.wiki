@@ -1,4 +1,4 @@
-The following soul types can be obtained from mobs:
+## Natural Golems
 
 * **Covetous Golem**: comes from Endermen. They can pick up items and put them in their linked inventory.
 * **Curious Golem**: comes from Slimes. If you give them a "block" item (i.e. a silk-touched diamond ore) to hold, they will stare at any nearby instances of that item - even through walls!
@@ -12,7 +12,7 @@ The following soul types can be obtained from mobs:
 * **Valiant Golem**: comes from Ravagers and Guardians. You can equip them with tools by right-clicking, and they'll fight off enemies.
 * **Weeping Golem**: comes from Ghasts. They can heal other golems and even other types of pets, like wolves.
 
-The following soul types can be obtained by random mutation in the soul grafter:
+## Mutated Golems
 
 * **Careful Golem**: comes from grafting Covetous and Curious souls. They will extract items from their linked chest and "sort" them into any container nearby that contains at least 1 of the same item.
 * **Rustic Golem**: comes from grafting Covetous and Entropic souls. They are similar to Entropic golems, but they'll break any crops, gourds, or 2-block sugarcanes they find nearby.
