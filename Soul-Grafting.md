@@ -1,11 +1,11 @@
 Soulstones might look simple, but each one has a set of attributes and genetics that determines the type and abilities of the golems it will create. These genes are:
 
-- **Type**: Determines what kind of golem this soulstone  will create.
-- **Potency**: Determines how many "offspring" you will get when you graft this soulstone.
-- **Strength**: Determines golem attack damage, what kind of blocks they can break, etc.
-- **Agility**: Determines how quickly a golem can move.
-- **Vigor**: Determines how much health a golem will have.
-- **Smarts**: Determines how far a golem can "see" when performing its tasks.
+- **Type**: determines what kind of golem this soulstone  will create.
+- **Potency**: determines how many "offspring" you will get when you graft this soulstone.
+- **Strength**: determines golem attack damage, what kind of blocks they can break, etc.
+- **Agility**: determines how quickly a golem can move.
+- **Vigor**: determines how much health a golem will have.
+- **Smarts**: determines how far a golem can "see" when performing its tasks.
 
 ## The Soul Mirror
 
