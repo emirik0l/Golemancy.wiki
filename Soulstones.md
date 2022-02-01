@@ -27,5 +27,12 @@ Soulstones have the following genes:
 - **Vigor**: Determines how much health a golem will have.
 - **Smarts**: Determines how far a golem can "see" when performing its tasks.
 
+## The Soul Grafter
 
+With a soul mirror, you can see the hidden genetics of your soulstones. However, souls captured from a natural mob will always have the exact same genes. If you want to breed soulstones together and get the best possible genes, you will need a soul grafter:
 
+![soul grafter recipe](https://raw.githubusercontent.com/emirik0l/Golemancy/main/readme/soul-grafter.png)
+
+As the name implies, the soul grafter lets you breed, or "graft" two soulstones together. It needs a constant supply of bone meal as fuel, and will also need plenty of empty soulstones to fill up with new souls. 
+
+![soul grafter screen](https://raw.githubusercontent.com/emirik0l/Golemancy/main/readme/soul-grafter-screen.png)
