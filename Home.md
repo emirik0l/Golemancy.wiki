@@ -8,7 +8,7 @@ Many of the hostile mobs in the Minecraft world have souls that can be captured 
 
 ![a filled soulstone](https://raw.githubusercontent.com/emirik0l/Golemancy/main/readme/filled-soulstone.png)
 
-You can also "clean" a filled soulstone to empty it out by crafting it with a piece of soul sand.
+You can also "clean" a filled soulstone to empty it out by crafting it with a piece of soul sand. Once you have at least one filled soulstone, you're ready to start creating golems!
 
 
 
