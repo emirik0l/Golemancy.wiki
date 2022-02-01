@@ -17,3 +17,19 @@ Clay golems are the basic type, but you can also create a terracotta golem by ba
 Terracotta golems are a bit sturdier and have some armor, and they can also be dyed by right clicking:
 
 ![dyed terracotta golems](https://raw.githubusercontent.com/emirik0l/Golemancy/main/readme/terracotta-dyed.png)
+
+## The Golem Wand
+
+The golem wand can be used to interact with your golems:
+
+![golem wand recipe](https://raw.githubusercontent.com/emirik0l/Golemancy/main/readme/golem-wand.png)
+
+This handy device has a number of useful functions:
+
+- Right click on a golem to make them follow you. Right click them again to tell them to stop.
+- Right click on a block, and any nearby golems who are following you will instantly teleport to you.
+- Sneak right click on a golem to put them in linking mode.
+- While in linking mode, right click on a block to link the golem to that block.
+- Link a golem to itself to unlink it.
+
+Golems consider their linked block as "home" and will return to it when they're not busy doing something else. Some golems can do other things with their linked block, like insert or extract items from a chest or other inventory.
