@@ -8,11 +8,11 @@
 |Entropic|Creepers/Silverfish|Link them to a block, and they'll break instances of that block they find nearby. They'll need a high strength to break hard blocks.|
 |Hungry|Hoglins/Zombies|Picks up items and eat them, destroying them. They can eat any item.|
 |Intrepid|Shulkers|Ranged golem that throws clay balls. Immune to clay balls from other golems.|
+|Marshy|Drowned|Give them a fishing rod, and they will fish for you. Agile golems fish faster, smarters golems produce less junk. Golems can never fish up treasure.|
+|Parched|Blazes/Husks|Can fill up an empty bucket from nearby water/lava blocks. If they're linked to an inventory, they can extract empty buckets and deposit full ones.|
+|Restless|Skeletons|Wander around randomly and don't do much... or maybe they're just looking for something to listen to?|
 
 
-* **Marshy Golem**: come from Drowned. Give them a fishing rod, and they will fish for you - smarter and more agile golems will fish faster and produce less junk. However, they can't fish treasure.
-* **Parched Golem**: come from Blazes and Husks. They can fill buckets from fluid blocks and store them in their linked inventory. They can also get empty buckets from their linked inventory.
-* **Restless Golem**: come from Skeletons. They wander around randomly, but don't do much else... do they?
 * **Tactile Golem**: come from Phantoms. They'll right-click their linked block every few seconds, like a player.
 * **Valiant Golem**: come from Ravagers and Guardians. You can equip them with tools by right-clicking, and they'll fight off enemies.
 * **Weeping Golem**: come from Ghasts. They can heal other golems and even other types of pets, like wolves.
