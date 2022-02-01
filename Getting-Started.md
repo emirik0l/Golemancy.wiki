@@ -2,8 +2,8 @@ Golemancy is a mod about capturing the souls of mobs, breeding them, and using t
 
 To get started with Golemancy, the first thing you will need is an empty soulstone, which is made from nether quartz in the stonecutter:
 
-![empty soulstone recipe](/readme/empty-soulstone.png)
+![empty soulstone recipe](https://raw.githubusercontent.com/emirik0l/Golemancy/main/readme/empty-soulstone.png)
 
 Many of the hostile mobs in the Minecraft world have souls that can be captured in a soulstone. All you need to do is kill them while you have at least one empty soulstone in your inventory, and it will fill up with their unique soul.
 
-![a filled soulstone](/readme/filled-soulstone.png)
+![a filled soulstone](https://raw.githubusercontent.com/emirik0l/Golemancy/main/readme/filled-soulstone.png)
