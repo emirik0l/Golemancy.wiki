@@ -2,13 +2,13 @@
 
 ||||
 |--- |--- |--- |
-|**Type**|**Origin**|**Description**|
+|**Type**|**Origin**|**Behavior**|
 |Covetous|Endermen|Picks up items, deposits in their linked inventory.|
 |Curious|Slimes|Give them a block to hold, and they'll stare at nearby instances - even through walls.|
 |Entropic|Creepers/Silverfish|Link them to a block, and they'll break instances of that block they find nearby. They'll need a high strength to break hard blocks.|
+|Hungry|Hoglins/Zombies|Pick up items and eat them, destroying them. They can eat any item.|
 
 
-* **Hungry Golem**: come from Hoglins and Zombies. They'll pick up items and eat them, destroying them. They can eat any item.
 * **Intrepid Golem**: come from Shulkers. They are ranged golems that throw clay balls at enemies.
 * **Marshy Golem**: come from Drowned. Give them a fishing rod, and they will fish for you - smarter and more agile golems will fish faster and produce less junk. However, they can't fish treasure.
 * **Parched Golem**: come from Blazes and Husks. They can fill buckets from fluid blocks and store them in their linked inventory. They can also get empty buckets from their linked inventory.
