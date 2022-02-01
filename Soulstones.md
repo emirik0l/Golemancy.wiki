@@ -36,3 +36,5 @@ With a soul mirror, you can see the hidden genetics of your soulstones. However,
 As the name implies, the soul grafter lets you breed, or "graft" two soulstones together. It needs a constant supply of bone meal as fuel, and will also need plenty of empty soulstones to fill up with new souls. 
 
 ![soul grafter screen](https://raw.githubusercontent.com/emirik0l/Golemancy/main/readme/soul-grafter-screen.png)
+
+In addition to cross-breeding the genes that already exist within a soulstone to create more powerful souls, certain combinations of soul types can mutate to create entirely new types of golem. These mutated souls cannot be obtained naturally, and must be discovered in the soul grafter.
