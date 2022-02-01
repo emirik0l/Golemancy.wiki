@@ -2,23 +2,23 @@
 
 Comes from Endermen. They pick up any dropped items nearby; if they're linked to an inventory, they'll deposit the items into it. Smarter golems can detect items from further away.
 
-## Curious Soul
+## Curious Golem
 
 Comes from Slimes. Give them a "block" to hold (i.e. a silk-touched diamond ore), and have them follow you around. If they detect any instances of that block nearby, they'll stare intently at it - even through solid walls! Smarter golems can "sense" further.
 
-## Entropic Soul
+## Entropic Golem
 
 Comes from Creepers and Silverfish. Link them to a block, and they'll break any instances of that same block they find nearby. Weak golems can only break soft materials, but stronger golems can break tougher blocks.
 
-## Hungry Soul
+## Hungry Golem
 
 Comes from Hoglins and Zombies. Similar to the entropic golem; however, instead of deposit items into a linked inventory, they just eat them - destroying them. They can eat any item, so be careful around them.
 
-## Intrepid Soul
+## Intrepid Golem
 
 Comes from Shulkers. They are ranged warriors that throw clay balls at enemies. They're immune to friendly fire and will never get angry at each other.
 
-## Marshy Soul
+## Marshy Golem
 
 Comes from Drowned. Give them a fishing rod, and they will fish for you at nearby water sources. Agile golems fish fish faster, and smart golems produce less junk. However, they can never fish up treasure.
 
