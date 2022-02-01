@@ -14,7 +14,7 @@ Clay golems are the basic type, but you can also create a terracotta golem by ba
 
 ![a terracotta golem](https://raw.githubusercontent.com/emirik0l/Golemancy/main/readme/terracotta.png)
 
-Terracotta golems are a bit sturdier and have some armor, and they can also be dyed by right clicking:
+Terracotta golems are a bit sturdier and have some armor, and they can also be dyed by using a piece of dye on them:
 
 ![dyed terracotta golems](https://raw.githubusercontent.com/emirik0l/Golemancy/main/readme/terracotta-dyed.png)
 
