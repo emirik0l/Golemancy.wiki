@@ -27,4 +27,4 @@ As the name implies, the soul grafter lets you breed or "graft" two soulstones t
 
 ![soul grafter screen](https://raw.githubusercontent.com/emirik0l/Golemancy/main/readme/soul-grafter-screen.png)
 
-In addition to cross-breeding the genes that already exist within a soulstone to create more powerful souls, certain combinations of soul types can mutate to create entirely new types of golem. These mutated souls cannot be obtained naturally, and must be discovered in the soul grafter.
+Certain combinations of soul types will occasionally "mutate", creating an entirely new type of golem. These mutated souls cannot be obtained naturally, and must be discovered in the soul grafter.
