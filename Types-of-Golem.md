@@ -15,11 +15,15 @@
 |Valiant|Guardians/Ravagers|Melee combat golem. Equip them with tools, and they'll use them in combat.|
 |Weeping|Ghasts|Can heal golems and even other pets, like wolves. However, they can't heal players or others peoples' pets.|
 
-
-
-
 ## Mutated Golems
 
-* **Careful Golem**: graft Covetous and Curious souls together. They will extract items from their linked chest and "sort" them into any container nearby that contains at least 1 of the same item.
+|||||
+|--- |--- |--- |--- |
+|**Type**|**Parents**|**Chance**|**Behavior**|
+|Careful|Covetous+Curious|10%|Extracts items from their linked inventory and "sorts" them into any container nearby that contains at least 1 of the same item.
+|Rustic|Covetous+Entropic|10%|
+|Verdant|Covetous+Tactile|10%|
+
+
 * **Rustic Golem**: graft Covetous and Entropic souls together. They are similar to Entropic golems, but they'll break any crops, gourds, or 2-block sugarcanes they find nearby.
 * **Verdant Golem**: graft Covetous and Tactile souls together. They will take seeds from a linked chest and plant them on any empty farmland they find nearby.
