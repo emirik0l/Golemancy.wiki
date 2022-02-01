@@ -1,0 +1,4 @@
+- [Home](https://github.com/emirik0l/Golemancy/wiki)
+- [Soulstones](https://github.com/emirik0l/Golemancy/wiki/Soulstones)
+- [Golems](https://github.com/emirik0l/Golemancy/wiki/Golems)
+- [Golem Types](https://github.com/emirik0l/Golemancy/wiki/Golem-Types)
