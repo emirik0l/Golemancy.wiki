@@ -22,6 +22,8 @@ Right-click to put the effigy in the world. Then right-click on it with a soulst
 
 ![a golem in the world](https://raw.githubusercontent.com/emirik0l/Golemancy/main/readme/golem.png)
 
+Different types of soulstone will create different kinds of golem who each have unique tasks they are capable of performing. You'll need to do some mob hunting if you want to collect them all!
+
 ## Terracotta Golems
 
 Clay golems are the basic type, but you can also create a terracotta golem by baking the effigy in a blast furnace before placing it down.
