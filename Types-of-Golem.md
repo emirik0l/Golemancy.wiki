@@ -3,6 +3,8 @@
 ||||
 |--- |--- |--- |
 |**Type**|**Origin**|**Description**|
+|Covetous|Endermen|Picks up items, deposits in their linked inventory.|
+|Curious|Slimes|Give them a block to hold, and they'll stare at nearby instances - even through walls.|
 
 * **Covetous Golem**: come from Endermen. They can pick up items and put them in their linked inventory.
 * **Curious Golem**: come from Slimes. If you give them a "block" item (i.e. a silk-touched diamond ore) to hold, they will stare at any nearby instances of that item - even through walls!
