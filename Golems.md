@@ -22,6 +22,16 @@ They can also be dyed by using a piece of dye on them:
 
 ![dyed terracotta golems](https://raw.githubusercontent.com/emirik0l/Golemancy/main/readme/terracotta-dyed.png)
 
+## Obsidian Golems
+
+The most expensive material of all to make an effigy out of is obsidian!
+
+![obsidian effigy recipe](https://github.com/emirik0l/Golemancy/blob/main/readme/obsidian-effigy.png)
+
+Although they're not much tougher than terracotta golems and can't be dyed, obsidian golems are completely immune to fire and lava - making them useful for excursions to the nether.
+
+![an obsidian golem](https://raw.githubusercontent.com/emirik0l/Golemancy/main/readme/obsidian.png)
+
 ## The Golem Wand
 
 The golem wand can be used to interact with your golems:
