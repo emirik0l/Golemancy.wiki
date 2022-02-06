@@ -24,7 +24,7 @@ They can also be dyed by using a piece of dye on them:
 
 ## Obsidian Golems
 
-The most expensive material of all to make an effigy out of is obsidian!
+The most expensive material of all to make an effigy out of is obsidian:
 
 ![obsidian effigy recipe](https://github.com/emirik0l/Golemancy/blob/main/readme/obsidian-effigy.png)
 
