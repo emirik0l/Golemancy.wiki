@@ -10,11 +10,15 @@ Different types of soulstone will create different kinds of golem who each have 
 
 ## Terracotta Golems
 
-Clay golems are the basic type, but you can also create a terracotta golem by baking the effigy in a blast furnace before placing it down.
+Clay golems are the basic type, but you can also create a terracotta golem by baking a clay effigy in a blast furnace before placing it down.
+
+![terracotta effigy recipe](https://github.com/emirik0l/Golemancy/blob/main/readme/terracotta-effigy.png)
+
+Terracotta golems are a bit sturdier than clay golems, with some armor to protect them.
 
 ![a terracotta golem](https://raw.githubusercontent.com/emirik0l/Golemancy/main/readme/terracotta.png)
 
-Terracotta golems are a bit sturdier and have some armor, and they can also be dyed by using a piece of dye on them:
+They can also be dyed by using a piece of dye on them:
 
 ![dyed terracotta golems](https://raw.githubusercontent.com/emirik0l/Golemancy/main/readme/terracotta-dyed.png)
 
